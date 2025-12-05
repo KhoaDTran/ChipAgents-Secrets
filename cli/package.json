@@ -1,0 +1,19 @@
+{
+  "name": "secret-sharing-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "secretcli": "./index.js"
+  },
+    "scripts": {
+      "start": "tsx index.jsx"
+    },
+  "dependencies": {
+    "ink": "^6.5.1",
+    "react": "^19.0.0",
+    "ink-text-input": "^6.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0"
+  }
+}
